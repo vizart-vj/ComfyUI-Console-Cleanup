@@ -1,0 +1,10 @@
+[project]
+name = "comfyui-console-cleanup"
+version = "0.1.1"
+description = "Selective ComfyUI backend console noise filter with a frontend control panel"
+requires-python = ">=3.10"
+
+[tool.comfy]
+PublisherId = "local"
+DisplayName = "Console Cleanup"
+Icon = ""
